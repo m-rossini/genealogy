@@ -1,6 +1,6 @@
 # Genealogy source search report
 
-Generated 2027-01-01 from `familia_marcos.ged`. 2 findings, 2 people with matches.
+Generated 2027-01-01 from `familia_marcos.ged`. 3 findings, 3 people with matches.
 
 Confidence combines name (30), date (30), place (15) and relations (25): 85+ confirmed, 60-84 probable, 35-59 possible, below 35 weak.
 
@@ -8,12 +8,21 @@ Living people are redacted in this report (the repo is public). Use `--include-l
 
 ## Matches
 
+### Lidia Rossini [@I18@] 1919-2013 - São Paulo, Sp, Brazil
+
+- **75% (probable)** - WikiTree - name 100x30, date 100x30, place 100x15, relations 0x25
+  - Lidia (Rossini) Pantera (1919-2013)
+  - https://www.wikitree.com/wiki/Rossini-73
+  - _29 Mar 1919 Sao Paulo, Sao Paulo, Brazil - 22 Aug 2013 Sao Paulo, Sao Paulo, Brazil. Managed by Marcos Tengelmann._
+  - record: {"name": "Lidia (Rossini) Pantera", "birth": "29 MAR 1919", "place": "Sao Paulo, Sao Paulo, Brazil", "relations": []}
+  - searched 2027-01-01
+
 ### João Rossini [@I61@] 1883-1945 - Attigliano, Umbria, Italia
 
 - **66% (probable)** - WikiTree - name 71x30, date 100x30, place 100x15, relations 0x25
-  - Rossini genealogy hub - Giovanni Rossini, 26 Mar 1883 Attigliano, Umbria, Italia - abt 19 Apr 1945 Hospital Leao XIII, Ipiranga, Sao Paulo
-  - https://www.wikitree.com/genealogy/ROSSINI
-  - _The hub lists Giovanni Rossini (26 Mar 1883 - abt 19 Apr 1945), Lidia (Rossini) Pantera, Cesarino Rossini and Sperino Rossini, all managed by Marcos Tengelmann. The GEDCOM has Joao Rossini born 18 Mar_
+  - Giovanni Rossini (1883-1945), WikiTree profile Rossini-74 - 26 Mar 1883 Attigliano, Umbria, Italia - abt 19 Apr 1945 Hospital Leao XIII, Ipiranga, Sao Paulo
+  - https://www.wikitree.com/wiki/Rossini-74
+  - _Profile Rossini-74 lists Giovanni Rossini (26 Mar 1883 - abt 19 Apr 1945), managed by Marcos Tengelmann. The GEDCOM has Joao Rossini born 18 Mar 1883, a date discrepancy to resolve._
   - record: {"name": "Giovanni Rossini", "birth": "26 MAR 1883", "place": "Attigliano, Umbria, Italia", "relations": []}
   - searched 2027-01-01
 
@@ -43,12 +52,6 @@ Living people are redacted in this report (the repo is public). Use `--include-l
 - [ ] **Arquivo Nacional** - `site:gov.br "Ivo Pantera" 1914-1916`
 - [ ] **FamilySearch Brasil** - `site:familysearch.org "Ivo Pantera" Brasil 1914-1916`
 - [ ] **Web** - `"Ivo Pantera" 1915 Santos, São Paulo, Brasil genealogy`
-
-### Lidia Rossini [@I18@] 1919-2013 - São Paulo, Sp, Brazil
-
-- [ ] **Arquivo Nacional** - `site:gov.br "Lidia Rossini" 1918-1920`
-- [ ] **FamilySearch Brasil** - `site:familysearch.org "Lidia Rossini" Brasil 1918-1920`
-- [ ] **Web** - `"Lidia Rossini" 1919 São Paulo, Sp, Brazil genealogy`
 
 ### Adolfo Pérez Blanco [@I51@] 1889-1933
 
@@ -133,3 +136,12 @@ Living people are redacted in this report (the repo is public). Use `--include-l
 
 - [ ] **PARES** - `site:pares.mcu.es "Antonio Pérez González" 1923-1925`
 - [ ] **Web** - `"Antonio Pérez González" 1924  genealogy`
+
+### Emma Tengelmann Riudavets [@I500005@] 1912-1912
+
+- [ ] **Web** - `"Emma Tengelmann Riudavets" 1912  genealogy`
+
+### Carmen Tengelmann Riudavets [@I44@] 1914-1996 - Madrid, España
+
+- [ ] **PARES** - `site:pares.mcu.es "Carmen Tengelmann Riudavets" 1913-1915`
+- [ ] **Web** - `"Carmen Tengelmann Riudavets" 1914 Madrid, España genealogy`
