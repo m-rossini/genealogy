@@ -9,7 +9,8 @@ Family history for the Marcos Tengelmann tree, kept as a GEDCOM export
 searches across reputable sources, merges findings recorded in
 `reports/findings/*.json`, scores every match with a confidence percentage
 (name 30, date 30, place 15, relations 25) and writes one Markdown report with
-the matches plus the next batch of searches.
+the matches plus the next batch of searches. Archive entry points per country
+are listed in [docs/sources.md](docs/sources.md).
 
 ```bash
 python3 tools/source_search.py status                # counts + pivot sources
