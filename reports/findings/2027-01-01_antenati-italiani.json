@@ -1,0 +1,44 @@
+[
+  {
+    "person": "@I500142@",
+    "source": "Antenati Italiani (collaborative index of Antenati/parish acts - SECONDARY)",
+    "url": "https://www.antenati-italiani.org/it/antenati?name=Vincenzo&surname=Beccato&mode=e",
+    "title": "Search results for Vincenzo Beccato - Antenati Italiani",
+    "snippet": "One result: Vincenzo Beccato, Moglie: Francesca Guarnieri, Figli: 1. Dates and place are masked for non-logged-in users. The reciprocal search for Francesca Guarnieri returns Francesca Guarnieri [also cited as Guernieri], Marito: Vincenzo Beccato, Figli: 1. Matches the GEDCOM couple F28 (one child, Giuseppe).",
+    "searched_at": "2027-01-01",
+    "record": {
+      "name": "Vincenzo Beccato",
+      "birth": "",
+      "place": "",
+      "relations": ["spouse: Francesca Guarnieri", "children: 1 (index count; matches F28)"]
+    }
+  },
+  {
+    "person": "@I74@",
+    "source": "Antenati Italiani (collaborative index of Antenati/parish acts - SECONDARY)",
+    "url": "https://www.antenati-italiani.org/it/antenati?name=Giuseppe&surname=Beccato&mode=e",
+    "title": "Search results for Giuseppe Beccato - Antenati Italiani",
+    "snippet": "One result: Giuseppe Beccato, Moglie: Carolina De Grandi, Figli: 3. Dates and place masked for non-logged-in users. The index says 3 children while GEDCOM couple F25 lists 7: strong name match, not proven.",
+    "searched_at": "2027-01-01",
+    "record": {
+      "name": "Giuseppe Beccato",
+      "birth": "",
+      "place": "",
+      "relations": ["spouse: Carolina De Grandi", "children: 3 in the index (GEDCOM F25: 7)"]
+    }
+  },
+  {
+    "person": "@I75@",
+    "source": "Antenati Italiani (collaborative index of Antenati/parish acts - SECONDARY)",
+    "url": "https://www.antenati-italiani.org/it/antenati?name=Carolina&surname=De%20Grandi&mode=e",
+    "title": "Search results for Carolina De Grandi - Antenati Italiani",
+    "snippet": "One result: Carolina De Grandi, Marito: Giuseppe Beccato, Figli: 3. Dates and place masked for non-logged-in users. Same couple as the Giuseppe Beccato entry, seen from the wife's side.",
+    "searched_at": "2027-01-01",
+    "record": {
+      "name": "Carolina De Grandi",
+      "birth": "",
+      "place": "",
+      "relations": ["spouse: Giuseppe Beccato", "children: 3 in the index"]
+    }
+  }
+]

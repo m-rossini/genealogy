@@ -1,0 +1,33 @@
+[
+  {
+    "person": "@I500210@",
+    "source": "Archivo Eclesiastico de Merida-Badajoz - Fondo Diocesano (index PDF)",
+    "url": "https://archivoeclesiastico.meridabadajoz.net/wp-content/uploads/2026/01/Barcarrota-1.pdf",
+    "title": "Expedientes matrimoniales extraordinarios despues de la bula Quo Gravius (1875-1925) - Barcarrota",
+    "snippet": "Caja 501, exp. 24, 1877: JOSE ANTONIO GONZALEZ BARATO Y MARIA DEL CARMEN MARTINEZ RUBIO. Probable but unverified match: the wife's second surname is Martinez Rubio, not Mata Rubio as in the tree.",
+    "searched_at": "2027-01-01",
+    "record": {
+      "name": "Jose Antonio Gonzalez Barato",
+      "birth": "",
+      "place": "Barcarrota (Badajoz)",
+      "relations": [
+        "spouse: Maria del Carmen Martinez Rubio (index; possibly Carmen Mata Rubio)",
+        "marriage 1877, Caja 501 exp. 24"
+      ]
+    }
+  },
+  {
+    "person": "@I500208@",
+    "source": "Gaceta de Madrid (BOE), Consejo Supremo de Guerra y Marina",
+    "url": "https://boe.es/gazeta/dias/1906/04/19/pdfs/GMD-1906-109.pdf",
+    "title": "Gaceta de Madrid num. 109, 19 abril 1906, p. 243 - Relacion de retiros (2a quincena de marzo)",
+    "snippet": "Guardia civil ... Idem Fidel Perez Espeso ........ 22*50 (monthly pay in pesetas). Identity not confirmed: the Gaceta gives no filiation or posting.",
+    "searched_at": "2027-01-01",
+    "record": {
+      "name": "Fidel Perez Espeso",
+      "birth": "",
+      "place": "Madrid (publication place; posting not stated)",
+      "relations": ["retired Guardia civil, 22.50 ptas/month (identity unconfirmed)"]
+    }
+  }
+]

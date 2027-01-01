@@ -1,0 +1,39 @@
+[
+  {
+    "person": "@I61@",
+    "source": "Museu da Imigração de São Paulo - Acervo Digital (Hospedaria de Imigrantes registers)",
+    "url": "https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=773958&livro=059&pagina=252&familia=63880",
+    "title": "PESQUISA - REGISTRO DE MATRICULA, Livro 059, Pagina 252, Familia 63880",
+    "snippet": "Family group: CESARE ROSSINI 46 (head, married), ANTONIA 42 (wife), ANNA 22, FIRMINA 19, FEDELI 16, GIOVANNI 14, AMILCARE 7 (children), ROSA 62 (mother-in-law, widow). Ship AGORDAT, arrival 10/09/1897, via SANTOS. Scanned page: https://www.museudaimigracao.org.br/uploads/portal/acervo/livros/pdfs/L059_252.pdf",
+    "searched_at": "2027-01-01",
+    "record": {
+      "name": "Giovanni Rossini",
+      "birth": "abt 1883 (age 14 in Sep 1897)",
+      "place": "Hospedaria de Imigrantes de Sao Paulo; ship AGORDAT; arrived via porto de Santos 10/09/1897",
+      "relations": [
+        "father: Cesare Rossini (46)",
+        "mother: Antonia (42)",
+        "siblings: Anna 22, Firmina 19, Fedeli 16, Amilcare 7",
+        "grandmother: Rosa 62 (widow, mother-in-law)"
+      ]
+    }
+  },
+  {
+    "person": "@I66@",
+    "source": "Museu da Imigração de São Paulo - Acervo Digital (Hospedaria de Imigrantes registers)",
+    "url": "https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=805055&livro=060&pagina=181&familia=51110",
+    "title": "PESQUISA - REGISTRO DE MATRICULA, Livro 060, Pagina 181, Familia 51110",
+    "snippet": "GIUSEPPE BECCATO 39 (head, married, shoe-last maker), CAROLINA 38 (wife), VALENTINA 15, LEOPOLDA 12, CLEMENTINO 10, LINTO 8, NATALE 5, DANTE 4. Ship MANILLA, arrival 30/10/1897, via SANTOS. The index says VALENTINA; the family records identify her as Venturina, later Ventura Rossini. Scanned page: https://www.museudaimigracao.org.br/uploads/portal/acervo/livros/pdfs/L060_181.pdf",
+    "searched_at": "2027-01-01",
+    "record": {
+      "name": "Valentina Beccato",
+      "birth": "abt 1882 (age 15 in Oct 1897)",
+      "place": "Hospedaria de Imigrantes de Sao Paulo; ship MANILLA; arrived via porto de Santos 30/10/1897",
+      "relations": [
+        "father: Giuseppe Beccato (39)",
+        "mother: Carolina (38)",
+        "siblings: Leopolda 12, Clementino 10, Linto 8, Natale 5, Dante 4"
+      ]
+    }
+  }
+]
